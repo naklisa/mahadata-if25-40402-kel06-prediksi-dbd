@@ -1,0 +1,20 @@
+# Lingkungan & kredensial
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Data mentah besar & berkas antara (dilarang diunggah ke Git)
+data/raw/
+*.parquet
+*.parquet.crc
+models/
+*.log
+*.tmp
+
+# Notebook & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
