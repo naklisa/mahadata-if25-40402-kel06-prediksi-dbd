@@ -1,0 +1,13 @@
+{
+  "input_file": "data/sample/sample_dbd.csv",
+  "engine": "offline_baseline",
+  "train_rows": 12,
+  "test_rows": 6,
+  "metrics_test": {
+    "naive_lag1": {
+      "mae": 1065.3333,
+      "rmse": 1711.3009,
+      "r2": 0.9909
+    }
+  }
+}
